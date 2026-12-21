@@ -12,7 +12,7 @@ jobs:
   unit:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: merge.jq
         run: bash test/merge-test.sh
       - name: shellcheck
@@ -29,7 +29,7 @@ jobs:
         image: registry:2
         ports: ["5000:5000"]
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
       - name: Push a test image
         id: image
